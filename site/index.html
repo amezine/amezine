@@ -6,7 +6,7 @@
   <title>Adel Mezine, PhD — Senior Data Scientist &amp; Applied ML Scientist</title>
   <meta
     name="description"
-    content="Adel Mezine, PhD — Senior Data Scientist and Applied ML Scientist based in Geneva, Switzerland. 8+ years in clinical AI, PyTorch deep learning, NLP/LLMs, large-scale data pipelines, and active learning."
+    content="Adel Mezine, PhD — Senior Data Scientist and Applied ML Scientist based in Geneva, Switzerland. 8+ years in clinical AI, gradient boosting and Scikit-learn, NLP/LLMs, large-scale data pipelines, and active learning."
   >
   <meta name="author" content="Adel Mezine">
   <meta property="og:title" content="Adel Mezine, PhD — Senior Data Scientist &amp; Applied ML Scientist">
@@ -169,8 +169,9 @@
           <p class="hero-summary">
             Computer Science PhD (Université Paris-Saclay) with <strong>8+ years of industry experience</strong>
             transforming raw, high-dimensional data into reliable AI systems across healthcare,
-            pharmaceuticals, rail transport, and IoT. Specialized in PyTorch deep learning, clinical NLP
-            and LLM/RAG pipelines, Snowflake data engineering, and Bayesian / active-learning methods.
+            pharmaceuticals, rail transport, and IoT. Specialized in <strong>Gradient Boosting and
+            Scikit-learn</strong>, clinical NLP and LLM/RAG pipelines, Snowflake data engineering,
+            and Bayesian / active-learning methods.
           </p>
 
           <p class="print-only-contact">
@@ -280,8 +281,8 @@
           <span class="metric-label">ROC-AUC on Komodo test cohort and external MIMIC-IV ICU validation</span>
         </div>
         <div class="metric-cell">
-          <span class="metric-value">#1 DREAM7</span>
-          <span class="metric-label">Lowest predictive error on unseen dynamics via EDEN active-learning MCTS</span>
+          <span class="metric-value">81% / 78%</span>
+          <span class="metric-label">Blinded clinical specialist validation on top AATD rare-disease candidates (COPD, 2024)</span>
         </div>
       </div>
     </section>
@@ -305,13 +306,20 @@
               <span class="role-location">Geneva, Switzerland</span>
             </div>
             <div>
-              <h4 class="role-title">Applied ML Tooling &amp; Open-Access Scientific Publishing</h4>
+              <h4 class="role-title">Applied AI Engineering &amp; Open-Access Scientific Publishing</h4>
               <ul class="role-bullets">
                 <li>
                   Translated, corrected, and published my Université Paris-Saclay PhD thesis as an open-access
                   English mdBook (<a href="https://amezine.github.io/active-learning-biological-systems/" target="_blank" rel="noopener noreferrer">active-learning-biological-systems</a>)
-                  complete with KaTeX math rendering, TikZ-to-SVG figure generation, and automated GitHub Actions
-                  pipelines producing web, PDF, and EPUB editions.
+                  and released the accompanying reorganized MATLAB thesis codebase
+                  (<a href="https://github.com/amezine/odessa" target="_blank" rel="noopener noreferrer">odessa</a>)
+                  with chapter-by-chapter documentation.
+                </li>
+                <li>
+                  Engineered <a href="https://github.com/amezine/digital_twin_avatar" target="_blank" rel="noopener noreferrer">digital_twin_avatar</a>,
+                  a 100% local open-weights voice-cloning and talking-body video presentation pipeline
+                  (<code>VoxCPM2</code> + <code>EchoMimicV3</code>) with a Gradio Studio UI, headless CLI, and
+                  Podman + <code>uv</code> multi-GPU dev containers.
                 </li>
                 <li>
                   Built <a href="https://github.com/amezine/python-boilerplate" target="_blank" rel="noopener noreferrer">python-boilerplate</a>,
@@ -322,8 +330,8 @@
               </ul>
               <div class="tag-row">
                 <span class="tag">Python</span>
-                <span class="tag">Copier</span>
-                <span class="tag">uv / ruff / ty</span>
+                <span class="tag">Gradio &amp; Podman</span>
+                <span class="tag">Copier &amp; uv</span>
                 <span class="tag">mdBook &amp; LaTeX</span>
                 <span class="tag">GitHub Actions</span>
               </div>
@@ -344,8 +352,9 @@
                   <strong>millions of medical records</strong>, automating data extraction and continuous updates.
                 </li>
                 <li>
-                  Developed <strong>PyTorch deep learning models</strong> for early detection of rare diseases,
-                  improving diagnostic precision through advanced classification pipelines.
+                  Developed <strong>Gradient Boosting</strong> and <strong>Scikit-learn</strong> classification
+                  models for early detection of rare diseases, optimizing diagnostic precision on large,
+                  imbalanced real-world clinical cohorts.
                 </li>
                 <li>
                   Fine-tuned <strong>Large Language Models (LLMs)</strong> and applied prompt engineering for
@@ -366,11 +375,11 @@
                 </li>
               </ul>
               <div class="tag-row">
-                <span class="tag">PyTorch</span>
+                <span class="tag">Gradient Boosting</span>
+                <span class="tag">Scikit-learn</span>
                 <span class="tag">LLMs &amp; RAG</span>
                 <span class="tag">Clinical NLP</span>
                 <span class="tag">Snowflake / Snowpark</span>
-                <span class="tag">Local GPU Infra</span>
                 <span class="tag">Docker &amp; MLflow</span>
               </div>
             </div>
@@ -457,7 +466,7 @@
             <span class="section-kicker">02 &middot; Open Source</span>
             <h2 class="section-title" id="projects-heading">Public Repositories</h2>
           </div>
-          <p class="section-note">Publicly available engineering and research repositories on GitHub.</p>
+          <p class="section-note">Publicly available research, applied AI, and Python engineering repositories on GitHub.</p>
         </div>
 
         <div class="projects-grid">
@@ -516,6 +525,101 @@
                 <a href="https://amezine.github.io/active-learning-biological-systems/" target="_blank" rel="noopener noreferrer">Read online &rarr;</a>
                 <a href="https://github.com/amezine/active-learning-biological-systems/releases/latest" target="_blank" rel="noopener noreferrer">PDF / EPUB</a>
                 <a href="https://github.com/amezine/active-learning-biological-systems" target="_blank" rel="noopener noreferrer">Source repository</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-label">PhD Thesis Code Archive &middot; MATLAB</div>
+              <h3 class="project-title">
+                <a href="https://github.com/amezine/odessa" target="_blank" rel="noopener noreferrer">
+                  odessa
+                </a>
+              </h3>
+              <p class="project-desc">
+                Reorganized archival release of the MATLAB codebase written for my PhD thesis
+                (<strong>EDEN</strong> and <strong>ODESSA</strong>): gene regulatory network ODE models built
+                from incidence matrices, symbolic-to-C/LaTeX compilation (CVODES), Unscented Kalman Filter
+                and Nelder-Mead estimation, and Monte Carlo tree search experimental design.
+              </p>
+
+              <div class="project-visual" aria-label="ODESSA module structure">
+                <pre class="project-code"><code><span class="code-cmd">src/biology</span>    Species, reactions &amp; GRN networks
+<span class="code-cmd">src/symbolic</span>   Symbolic ODEs &rarr; C (CVODES) &amp; LaTeX
+<span class="code-cmd">src/estimation</span> Unscented Kalman filter &amp; Nelder-Mead
+<span class="code-cmd">src/design</span>     EDEN experiments &amp; bandit tree search</code></pre>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">MATLAB</span>
+                <span class="tag">ODE / CVODES</span>
+                <span class="tag">UKF</span>
+                <span class="tag">Tree Search</span>
+                <span class="tag">GPL-3.0</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/amezine/odessa" target="_blank" rel="noopener noreferrer">Explore archive &rarr;</a>
+                <a href="https://github.com/amezine/odessa/blob/main/THESIS_MAP.md" target="_blank" rel="noopener noreferrer">Thesis map</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-label">Local Generative AI Pipeline &middot; Python &amp; Gradio</div>
+              <h3 class="project-title">
+                <a href="https://github.com/amezine/digital_twin_avatar" target="_blank" rel="noopener noreferrer">
+                  digital_twin_avatar
+                </a>
+              </h3>
+              <p class="project-desc">
+                100% local, open-weights voice cloning and talking-body video presentation pipeline with
+                zero cloud APIs. Chains <code>VoxCPM2</code> (48 kHz voice cloning with automatic VRAM release)
+                into <code>EchoMimicV3</code> (half-body portrait animation), served through a Gradio Web Studio,
+                headless CLI, and Podman + <code>uv</code> NVIDIA/AMD GPU dev containers.
+              </p>
+
+              <div class="project-visual" aria-label="Two-stage local avatar synthesis pipeline">
+                <svg class="eden-diagram" viewBox="0 0 460 104" role="img" aria-label="Pipeline: Script and voice sample to VoxCPM2 voice cloning, VRAM handoff to EchoMimicV3 portrait animation, producing local video output">
+                  <defs>
+                    <marker id="arrow-head-twin" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 1 1 L 9 5 L 1 9 z" fill="var(--accent)"></path>
+                    </marker>
+                  </defs>
+                  <rect x="6" y="16" width="126" height="58" rx="5" fill="var(--bg-surface)" stroke="var(--accent)" stroke-width="1.4"></rect>
+                  <text x="69" y="39" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--accent)">STAGE 1: TTS</text>
+                  <text x="69" y="57" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" fill="var(--ink-secondary)">VoxCPM2 (48 kHz)</text>
+
+                  <line x1="132" y1="45" x2="165" y2="45" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arrow-head-twin)"></line>
+
+                  <rect x="167" y="16" width="126" height="58" rx="5" fill="var(--bg-surface)" stroke="var(--accent)" stroke-width="1.4"></rect>
+                  <text x="230" y="39" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--accent)">STAGE 2: VIDEO</text>
+                  <text x="230" y="57" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" fill="var(--ink-secondary)">EchoMimicV3</text>
+
+                  <line x1="293" y1="45" x2="326" y2="45" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arrow-head-twin)"></line>
+
+                  <rect x="328" y="16" width="126" height="58" rx="5" fill="var(--bg-surface)" stroke="var(--rule-strong)" stroke-width="1.2"></rect>
+                  <text x="391" y="39" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--accent)">INTERFACES</text>
+                  <text x="391" y="57" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" fill="var(--ink-secondary)">Gradio UI &amp; CLI</text>
+
+                  <text x="230" y="92" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--ink-muted)">100% offline &middot; automatic VRAM unload &middot; Podman + uv</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Gradio</span>
+                <span class="tag">Podman &amp; uv</span>
+                <span class="tag">Local GPU Inference</span>
+                <span class="tag">ruff &amp; pytest</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/amezine/digital_twin_avatar" target="_blank" rel="noopener noreferrer">Explore repository &rarr;</a>
               </div>
             </div>
           </article>
@@ -582,15 +686,17 @@ uv &middot; ruff &middot; ty &middot; pytest &middot; pre-commit &middot; devcon
           <p class="phd-body">
             Formulated laboratory experimental design for gene regulatory networks (45 unknown ODE parameters,
             costed perturbations, fixed budget) as a sequential single-player game solved via Monte Carlo Tree
-            Search and multi-armed bandits (<strong>EDEN</strong>). Evaluated on the international
-            <strong>DREAM7</strong> benchmark against 12 participating teams, EDEN achieved the
-            <strong>lowest predictive error (#1)</strong> on unseen network trajectories and the
-            <strong>second-lowest parameter estimation error (#2)</strong>—automating the multi-step lookahead
-            previously crafted by hand.
+            Search and multi-armed bandits (<strong>EDEN</strong>). During the international
+            <strong>2012 DREAM7</strong> competition (prior to EDEN), our team (<em>amis2011</em>) finished
+            <strong>5th out of 12</strong> teams. In post-competition evaluation under reproduced benchmark
+            conditions, EDEN achieved the lowest predictive error on unseen network trajectories and the
+            second-lowest parameter estimation error compared with the 12 competition entries—automating the
+            multi-step lookahead previously crafted by hand.
           </p>
           <div class="phd-links">
             <a href="https://amezine.github.io/active-learning-biological-systems/in-brief.html" target="_blank" rel="noopener noreferrer">Non-specialist summary &rarr;</a>
             <a href="https://amezine.github.io/active-learning-biological-systems/" target="_blank" rel="noopener noreferrer">Full English edition</a>
+            <a href="https://github.com/amezine/odessa" target="_blank" rel="noopener noreferrer">MATLAB code archive (odessa)</a>
             <a href="https://theses.fr/2016SACLE030" target="_blank" rel="noopener noreferrer">Official French record (theses.fr)</a>
           </div>
         </article>
@@ -793,16 +899,16 @@ uv &middot; ruff &middot; ty &middot; pytest &middot; pre-commit &middot; devcon
               <div class="skill-group">
                 <h4 class="skill-group-title">AI &amp; Machine Learning</h4>
                 <p class="skill-group-items">
-                  PyTorch, Deep Learning, NLP (NER, LLMs, Fine-Tuning, Prompt Engineering, RAG),
-                  Active Learning, Reinforcement Learning, Computer Vision, Bayesian Statistics,
-                  Scikit-learn, RASA, spaCy
+                  Scikit-learn (Expert), Gradient Boosting, Tabular ML, NLP (NER, LLMs, Fine-Tuning,
+                  Prompt Engineering, RAG), Active Learning, Reinforcement Learning, Bayesian Statistics,
+                  Computer Vision, RASA, spaCy
                 </p>
               </div>
               <div class="skill-group">
                 <h4 class="skill-group-title">Data Engineering &amp; MLOps</h4>
                 <p class="skill-group-items">
-                  Large-Scale ETL Pipelines, Production Model Deployment, Docker, MLflow, Kedro,
-                  Flask, FastAPI, On-Premise GPU Inference, Database Design, AWS, Azure
+                  Large-Scale ETL Pipelines, Production Model Deployment, Docker / Podman, MLflow, Kedro,
+                  Flask, FastAPI, Gradio, On-Premise GPU Inference, Database Design, AWS, Azure
                 </p>
               </div>
               <div class="skill-group">
