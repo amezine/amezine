@@ -393,7 +393,8 @@ a:hover {
 
 /* ---------- Hero / Editorial Masthead ---------- */
 .hero {
-  padding: 64px 0 48px;
+  padding: 64px 0 56px;
+  border-bottom: 1px solid var(--rule-subtle);
 }
 
 .hero-grid {

@@ -41,8 +41,8 @@ PhD in Computer Science (Université Paris-Saclay) with **8+ years of industry e
 
 | Area | Technologies & Methods |
 | :--- | :--- |
-| **Languages & Data** | Python (Expert), SQL (PostgreSQL, Snowflake / Snowpark), Pandas, Polars, Rust |
 | **AI & Machine Learning** | Scikit-learn (Expert), Gradient Boosting, Tabular ML, NLP (NER, LLMs, Fine-Tuning, Prompt Engineering, RAG), Active Learning, Reinforcement Learning, Bayesian Statistics, Computer Vision, RASA, spaCy |
+| **Languages & Data** | Python (Expert), SQL (PostgreSQL, Snowflake / Snowpark), Pandas, Polars, Rust |
 | **Engineering & MLOps** | Large-Scale ETL Pipelines, Docker / Podman, MLflow, Kedro, Flask, FastAPI, Gradio, On-Premise GPU Inference, AWS, Azure |
 | **Credentials & Languages** | PhD CS (Paris-Saclay) · Azure Cloud (2020), Deep Learning (2017), GDPR (2022) · French (Native), English (Professional) |
 

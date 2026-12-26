@@ -265,79 +265,18 @@
       </div>
     </section>
 
-    <!-- ==================== Selected Evidence Band ==================== -->
-    <section class="metrics-band" aria-label="Key quantitative highlights">
-      <div class="container metrics-grid">
-        <div class="metric-cell">
-          <span class="metric-value">8+ yrs</span>
-          <span class="metric-label">Production ML &amp; data engineering across healthcare, pharma, transport &amp; IoT</span>
-        </div>
-        <div class="metric-cell">
-          <span class="metric-value">341,697</span>
-          <span class="metric-label">Patient records modeled in the ERS 2026 ARDS early-prediction study</span>
-        </div>
-        <div class="metric-cell">
-          <span class="metric-value">0.89 / 0.88</span>
-          <span class="metric-label">ROC-AUC on Komodo test cohort and external MIMIC-IV ICU validation</span>
-        </div>
-        <div class="metric-cell">
-          <span class="metric-value">81% / 78%</span>
-          <span class="metric-label">Blinded clinical specialist validation on top AATD rare-disease candidates (COPD, 2024)</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ==================== Experience ==================== -->
     <section class="section" id="experience" aria-labelledby="experience-heading">
       <div class="container">
         <div class="section-header">
           <div>
             <span class="section-kicker">01 &middot; Career Chronology</span>
-            <h2 class="section-title" id="experience-heading">Industry Experience &amp; Open-Source Work</h2>
+            <h2 class="section-title" id="experience-heading">Industry Experience</h2>
           </div>
           <p class="section-note">End-to-end delivery from raw clinical, genomic, and sensor data to production systems.</p>
         </div>
 
         <div class="timeline">
-          <article class="role-item">
-            <div class="role-meta">
-              <span class="role-period">2025 &ndash; Present</span>
-              <h3 class="role-org">Open-Source &amp; Independent R&amp;D</h3>
-              <span class="role-location">Geneva, Switzerland</span>
-            </div>
-            <div>
-              <h4 class="role-title">Applied AI Engineering &amp; Open-Access Scientific Publishing</h4>
-              <ul class="role-bullets">
-                <li>
-                  Translated, corrected, and published my Université Paris-Saclay PhD thesis as an open-access
-                  English mdBook (<a href="https://amezine.github.io/active-learning-biological-systems/" target="_blank" rel="noopener noreferrer">active-learning-biological-systems</a>)
-                  and released the accompanying reorganized MATLAB thesis codebase
-                  (<a href="https://github.com/amezine/odessa" target="_blank" rel="noopener noreferrer">odessa</a>)
-                  with chapter-by-chapter documentation.
-                </li>
-                <li>
-                  Engineered <a href="https://github.com/amezine/digital_twin_avatar" target="_blank" rel="noopener noreferrer">digital_twin_avatar</a>,
-                  a 100% local open-weights voice-cloning and talking-body video presentation pipeline
-                  (<code>VoxCPM2</code> + <code>EchoMimicV3</code>) with a Gradio Studio UI, headless CLI, and
-                  Podman + <code>uv</code> multi-GPU dev containers.
-                </li>
-                <li>
-                  Built <a href="https://github.com/amezine/python-boilerplate" target="_blank" rel="noopener noreferrer">python-boilerplate</a>,
-                  an opinionated Copier template standardizing modern Python libraries, CLIs, Streamlit apps, and
-                  FastAPI services with <code>uv</code>, <code>ruff</code>, <code>ty</code>, coverage-checked
-                  <code>pytest</code>, dev containers, and AI coding agent rules.
-                </li>
-              </ul>
-              <div class="tag-row">
-                <span class="tag">Python</span>
-                <span class="tag">Gradio &amp; Podman</span>
-                <span class="tag">Copier &amp; uv</span>
-                <span class="tag">mdBook &amp; LaTeX</span>
-                <span class="tag">GitHub Actions</span>
-              </div>
-            </div>
-          </article>
-
           <article class="role-item">
             <div class="role-meta">
               <span class="role-period">Jan 2022 &ndash; Aug 2025</span>
@@ -369,9 +308,13 @@
                   substantially reducing cohort analytical processing times.
                 </li>
                 <li>
-                  Co-authored peer-reviewed clinical ML studies on Alpha-1 Antitrypsin Deficiency
-                  (<a href="#pub-copd-2024">COPD, 2024</a>) and early ARDS prediction in pneumonia patients
-                  (<a href="#pub-erj-2026">ERJ / ERS Congress, 2026</a>).
+                  Co-authored peer-reviewed clinical ML studies from this work: early <strong>ARDS</strong>
+                  prediction across <strong>341,697</strong> US pneumonia patient records
+                  (<a href="#pub-erj-2026">ERJ / ERS Congress, 2026</a>; <strong>0.89 ROC-AUC / 0.84 PR-AUC</strong>
+                  on the Komodo test cohort and <strong>0.88 ROC-AUC / 0.81 PR-AUC</strong> on external
+                  MIMIC-IV ICU validation) and <strong>Alpha-1 Antitrypsin Deficiency</strong> detection
+                  (<a href="#pub-copd-2024">COPD, 2024</a>; <strong>81%</strong> and <strong>78%</strong>
+                  blinded specialist confirmation on top candidates).
                 </li>
               </ul>
               <div class="tag-row">
@@ -891,17 +834,17 @@ uv &middot; ruff &middot; ty &middot; pytest &middot; pre-commit &middot; devcon
             <h3 class="subsection-title">Technical Stack</h3>
             <div class="skills-stack">
               <div class="skill-group">
-                <h4 class="skill-group-title">Languages &amp; Data Processing</h4>
-                <p class="skill-group-items">
-                  Python (Expert), SQL (PostgreSQL, Snowflake / Snowpark), Pandas, Polars, Rust
-                </p>
-              </div>
-              <div class="skill-group">
                 <h4 class="skill-group-title">AI &amp; Machine Learning</h4>
                 <p class="skill-group-items">
                   Scikit-learn (Expert), Gradient Boosting, Tabular ML, NLP (NER, LLMs, Fine-Tuning,
                   Prompt Engineering, RAG), Active Learning, Reinforcement Learning, Bayesian Statistics,
                   Computer Vision, RASA, spaCy
+                </p>
+              </div>
+              <div class="skill-group">
+                <h4 class="skill-group-title">Languages &amp; Data Processing</h4>
+                <p class="skill-group-items">
+                  Python (Expert), SQL (PostgreSQL, Snowflake / Snowpark), Pandas, Polars, Rust
                 </p>
               </div>
               <div class="skill-group">
