@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adel Mezine, PhD — Senior Data Scientist &amp; Applied ML Scientist</title>
+  <meta
+    name="description"
+    content="Adel Mezine, PhD — Senior Data Scientist and Applied ML Scientist based in Geneva, Switzerland. 8+ years in clinical AI, PyTorch deep learning, NLP/LLMs, large-scale data pipelines, and active learning."
+  >
+  <meta name="author" content="Adel Mezine">
+  <meta property="og:title" content="Adel Mezine, PhD — Senior Data Scientist &amp; Applied ML Scientist">
+  <meta
+    property="og:description"
+    content="PhD in Computer Science (Université Paris-Saclay) with 8+ years building production ML, clinical AI, NLP/LLM, and large-scale data systems in Switzerland and France."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://amezine.github.io/amezine/">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("amezine-theme");
+        var prefersDark =
+          window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : prefersDark ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (_) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Adel Mezine",
+      "honorificSuffix": "PhD",
+      "jobTitle": "Senior Data Scientist & Applied ML Scientist",
+      "url": "https://amezine.github.io/amezine/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Geneva",
+        "addressCountry": "CH"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Université Paris-Saclay"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Université d'Évry Val d'Essonne"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "École MATMECA"
+        }
+      ],
+      "sameAs": [
+        "https://github.com/amezine",
+        "https://www.linkedin.com/in/amezine",
+        "https://www.researchgate.net/profile/Adel-Mezine"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#overview" aria-label="Adel Mezine home">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span>Adel Mezine, PhD</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link is-active" href="#overview">Overview</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#research">Research</a>
+        <a class="nav-link" href="#skills">Skills &amp; Education</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn btn-ghost"
+          id="print-cv-header"
+          data-print-cv
+          title="Print or save this page as a formatted PDF CV"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span class="header-print-label">Print / PDF CV</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch to navy dark theme"
+          aria-pressed="false"
+        >
+          <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
+      <div class="mobile-drawer-inner">
+        <a href="#overview">Overview</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research &amp; Publications</a>
+        <a href="#skills">Skills &amp; Education</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== Hero / Executive Masthead ==================== -->
+    <section class="hero" id="overview" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">Geneva, Switzerland &middot; Senior Data Scientist &amp; Applied ML Scientist</p>
+          <h1 class="hero-title" id="hero-heading">Adel Mezine, PhD</h1>
+          <p class="hero-subtitle">Production Machine Learning, Clinical AI, NLP &amp; Large-Scale Data Systems</p>
+          <p class="hero-summary">
+            Computer Science PhD (Université Paris-Saclay) with <strong>8+ years of industry experience</strong>
+            transforming raw, high-dimensional data into reliable AI systems across healthcare,
+            pharmaceuticals, rail transport, and IoT. Specialized in PyTorch deep learning, clinical NLP
+            and LLM/RAG pipelines, Snowflake data engineering, and Bayesian / active-learning methods.
+          </p>
+
+          <p class="print-only-contact">
+            Geneva, Switzerland &middot; linkedin.com/in/amezine &middot; github.com/amezine &middot; amezine.github.io/amezine
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              id="cta-linkedin"
+              href="https://www.linkedin.com/in/amezine"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              Connect on LinkedIn
+            </a>
+
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="print-cv-hero"
+              data-print-cv
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              Print / Save CV as PDF
+            </button>
+          </div>
+
+          <div class="hero-links" aria-label="External profiles">
+            <a href="https://github.com/amezine" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.researchgate.net/profile/Adel-Mezine" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+              ResearchGate
+            </a>
+            <a href="https://amezine.github.io/active-learning-biological-systems/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+              PhD Thesis (mdBook)
+            </a>
+          </div>
+        </div>
+
+        <aside class="dossier-card" aria-label="Recruiter summary">
+          <h2 class="dossier-heading">Recruiter Brief</h2>
+          <dl class="dossier-list">
+            <div class="dossier-row">
+              <dt>Status</dt>
+              <dd class="status-strong">Actively open to Senior Data Scientist &amp; Applied ML Scientist roles</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Location</dt>
+              <dd>Geneva / Lausanne, Switzerland &middot; Hybrid or Remote</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Track Record</dt>
+              <dd>8+ years industry &middot; PhD in Computer Science (Paris-Saclay)</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Domains</dt>
+              <dd>Healthcare &amp; Rare Diseases, Pharma Genomics, Rail, IoT</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Languages</dt>
+              <dd>French (Native), English (Professional)</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Contact</dt>
+              <dd>Direct inquiries via <a href="https://www.linkedin.com/in/amezine" target="_blank" rel="noopener noreferrer">LinkedIn</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== Selected Evidence Band ==================== -->
+    <section class="metrics-band" aria-label="Key quantitative highlights">
+      <div class="container metrics-grid">
+        <div class="metric-cell">
+          <span class="metric-value">8+ yrs</span>
+          <span class="metric-label">Production ML &amp; data engineering across healthcare, pharma, transport &amp; IoT</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-value">341,697</span>
+          <span class="metric-label">Patient records modeled in the ERS 2026 ARDS early-prediction study</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-value">0.89 / 0.88</span>
+          <span class="metric-label">ROC-AUC on Komodo test cohort and external MIMIC-IV ICU validation</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-value">#1 DREAM7</span>
+          <span class="metric-label">Lowest predictive error on unseen dynamics via EDEN active-learning MCTS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Experience ==================== -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">01 &middot; Career Chronology</span>
+            <h2 class="section-title" id="experience-heading">Industry Experience &amp; Open-Source Work</h2>
+          </div>
+          <p class="section-note">End-to-end delivery from raw clinical, genomic, and sensor data to production systems.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="role-item">
+            <div class="role-meta">
+              <span class="role-period">2025 &ndash; Present</span>
+              <h3 class="role-org">Open-Source &amp; Independent R&amp;D</h3>
+              <span class="role-location">Geneva, Switzerland</span>
+            </div>
+            <div>
+              <h4 class="role-title">Applied ML Tooling &amp; Open-Access Scientific Publishing</h4>
+              <ul class="role-bullets">
+                <li>
+                  Translated, corrected, and published my Université Paris-Saclay PhD thesis as an open-access
+                  English mdBook (<a href="https://amezine.github.io/active-learning-biological-systems/" target="_blank" rel="noopener noreferrer">active-learning-biological-systems</a>)
+                  complete with KaTeX math rendering, TikZ-to-SVG figure generation, and automated GitHub Actions
+                  pipelines producing web, PDF, and EPUB editions.
+                </li>
+                <li>
+                  Built <a href="https://github.com/amezine/python-boilerplate" target="_blank" rel="noopener noreferrer">python-boilerplate</a>,
+                  an opinionated Copier template standardizing modern Python libraries, CLIs, Streamlit apps, and
+                  FastAPI services with <code>uv</code>, <code>ruff</code>, <code>ty</code>, coverage-checked
+                  <code>pytest</code>, dev containers, and AI coding agent rules.
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Copier</span>
+                <span class="tag">uv / ruff / ty</span>
+                <span class="tag">mdBook &amp; LaTeX</span>
+                <span class="tag">GitHub Actions</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="role-item">
+            <div class="role-meta">
+              <span class="role-period">Jan 2022 &ndash; Aug 2025</span>
+              <h3 class="role-org">Volv Global</h3>
+              <span class="role-location">Lausanne, Switzerland</span>
+            </div>
+            <div>
+              <h4 class="role-title">Software Engineer &amp; Data Scientist</h4>
+              <ul class="role-bullets">
+                <li>
+                  Designed and deployed large-scale data pipelines processing cohorts of
+                  <strong>millions of medical records</strong>, automating data extraction and continuous updates.
+                </li>
+                <li>
+                  Developed <strong>PyTorch deep learning models</strong> for early detection of rare diseases,
+                  improving diagnostic precision through advanced classification pipelines.
+                </li>
+                <li>
+                  Fine-tuned <strong>Large Language Models (LLMs)</strong> and applied prompt engineering for
+                  medical text translation and complex clinical NLP analysis.
+                </li>
+                <li>
+                  Architected <strong>on-premise GPU infrastructure</strong> for local LLM inference and
+                  implemented <strong>Retrieval-Augmented Generation (RAG)</strong> workflows.
+                </li>
+                <li>
+                  Optimized large-scale <strong>Snowflake</strong> queries with <strong>Snowpark</strong>,
+                  substantially reducing cohort analytical processing times.
+                </li>
+                <li>
+                  Co-authored peer-reviewed clinical ML studies on Alpha-1 Antitrypsin Deficiency
+                  (<a href="#pub-copd-2024">COPD, 2024</a>) and early ARDS prediction in pneumonia patients
+                  (<a href="#pub-erj-2026">ERJ / ERS Congress, 2026</a>).
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">PyTorch</span>
+                <span class="tag">LLMs &amp; RAG</span>
+                <span class="tag">Clinical NLP</span>
+                <span class="tag">Snowflake / Snowpark</span>
+                <span class="tag">Local GPU Infra</span>
+                <span class="tag">Docker &amp; MLflow</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="role-item">
+            <div class="role-meta">
+              <span class="role-period">Sep 2019 &ndash; Dec 2021</span>
+              <h3 class="role-org">Tessella (Capgemini Engineering)</h3>
+              <span class="role-location">Paris, France</span>
+            </div>
+            <div>
+              <h4 class="role-title">Data Science Consultant</h4>
+              <ul class="role-bullets">
+                <li>
+                  Delivered production NLP for the rail transport sector (<strong>SNCF</strong>): built
+                  <strong>Named Entity Recognition (NER)</strong> models to structure maintenance notes and
+                  deployed them into production via <strong>Flask</strong> applications.
+                </li>
+                <li>
+                  Architected <strong>AWS cloud infrastructure</strong> for deploying conversational agents
+                  (<strong>RASA</strong>, <strong>spaCy</strong>) supporting healthcare patient monitoring.
+                </li>
+                <li>
+                  Analyzed and visualized <strong>genomic data</strong> for the pharmaceutical sector
+                  (<strong>GSK</strong>), building interactive dashboards for therapeutic decision support.
+                </li>
+                <li>
+                  Advised business stakeholders to define realistic modeling objectives grounded in data
+                  quality and operational availability.
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">NLP / NER</span>
+                <span class="tag">RASA &amp; spaCy</span>
+                <span class="tag">Flask</span>
+                <span class="tag">AWS</span>
+                <span class="tag">Genomics Analytics</span>
+                <span class="tag">Python &amp; SQL</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="role-item">
+            <div class="role-meta">
+              <span class="role-period">Nov 2016 &ndash; Aug 2019</span>
+              <h3 class="role-org">Weenect</h3>
+              <span class="role-location">Paris, France</span>
+            </div>
+            <div>
+              <h4 class="role-title">Machine Learning R&amp;D Engineer</h4>
+              <ul class="role-bullets">
+                <li>
+                  Developed <strong>anomaly detection</strong> and point-of-interest discovery algorithms over
+                  geospatial time series for connected GPS tracking devices.
+                </li>
+                <li>
+                  Implemented <strong>Bayesian filtering</strong> methods for accurate geolocation estimation,
+                  significantly improving tracking reliability in complex urban environments.
+                </li>
+                <li>
+                  Engineered <strong>IoT fall-detection prototypes</strong> (Arduino, MEMS sensors) combining
+                  embedded signal processing with supervised machine learning.
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">Bayesian Filtering</span>
+                <span class="tag">Geospatial Time Series</span>
+                <span class="tag">Anomaly Detection</span>
+                <span class="tag">Signal Processing</span>
+                <span class="tag">IoT / MEMS</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Featured Public Projects ==================== -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">02 &middot; Open Source</span>
+            <h2 class="section-title" id="projects-heading">Public Repositories</h2>
+          </div>
+          <p class="section-note">Publicly available engineering and research repositories on GitHub.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div>
+              <div class="project-label">PhD Thesis &middot; Active Learning &amp; Systems Biology</div>
+              <h3 class="project-title">
+                <a href="https://github.com/amezine/active-learning-biological-systems" target="_blank" rel="noopener noreferrer">
+                  active-learning-biological-systems
+                </a>
+              </h3>
+              <p class="project-desc">
+                Complete English translation and open-access mdBook edition of my 2016 PhD thesis on budgeted
+                sequential experimental design for biological ODE networks. Built with offline KaTeX rendering,
+                reproducible TikZ-to-SVG diagrams, and GitHub Actions workflows publishing web, PDF, and EPUB artifacts.
+              </p>
+
+              <div class="project-visual" aria-label="Diagram of the 3-step EDEN active learning cycle">
+                <svg class="eden-diagram" viewBox="0 0 460 104" role="img" aria-label="EDEN cycle: Estimate parameters, Recommend next experiment via MCTS, Run experiment and update data">
+                  <defs>
+                    <marker id="arrow-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 1 1 L 9 5 L 1 9 z" fill="var(--accent)"></path>
+                    </marker>
+                  </defs>
+                  <rect x="6" y="16" width="126" height="58" rx="5" fill="var(--bg-surface)" stroke="var(--rule-strong)" stroke-width="1.2"></rect>
+                  <text x="69" y="39" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--accent)">1. ESTIMATE</text>
+                  <text x="69" y="57" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" fill="var(--ink-secondary)">Candidate ODE sets</text>
+
+                  <line x1="132" y1="45" x2="165" y2="45" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arrow-head)"></line>
+
+                  <rect x="167" y="16" width="126" height="58" rx="5" fill="var(--bg-surface)" stroke="var(--accent)" stroke-width="1.4"></rect>
+                  <text x="230" y="39" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--accent)">2. RECOMMEND</text>
+                  <text x="230" y="57" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" fill="var(--ink-secondary)">MCTS / Bandit search</text>
+
+                  <line x1="293" y1="45" x2="326" y2="45" stroke="var(--accent)" stroke-width="1.4" marker-end="url(#arrow-head)"></line>
+
+                  <rect x="328" y="16" width="126" height="58" rx="5" fill="var(--bg-surface)" stroke="var(--rule-strong)" stroke-width="1.2"></rect>
+                  <text x="391" y="39" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="var(--accent)">3. EXPERIMENT</text>
+                  <text x="391" y="57" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" fill="var(--ink-secondary)">Observe &amp; spend budget</text>
+
+                  <path d="M 391 74 L 391 92 L 69 92 L 69 76" fill="none" stroke="var(--accent)" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#arrow-head)"></path>
+                  <text x="230" y="88" text-anchor="middle" font-family="var(--font-mono)" font-size="9" fill="var(--ink-muted)">iterate until experimental budget is spent</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Active Learning</span>
+                <span class="tag">MCTS</span>
+                <span class="tag">mdBook</span>
+                <span class="tag">KaTeX &amp; TikZ</span>
+                <span class="tag">CC BY 4.0</span>
+              </div>
+              <div class="project-links">
+                <a href="https://amezine.github.io/active-learning-biological-systems/" target="_blank" rel="noopener noreferrer">Read online &rarr;</a>
+                <a href="https://github.com/amezine/active-learning-biological-systems/releases/latest" target="_blank" rel="noopener noreferrer">PDF / EPUB</a>
+                <a href="https://github.com/amezine/active-learning-biological-systems" target="_blank" rel="noopener noreferrer">Source repository</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <div class="project-label">Python Engineering &middot; AI-Agent Workflows</div>
+              <h3 class="project-title">
+                <a href="https://github.com/amezine/python-boilerplate" target="_blank" rel="noopener noreferrer">
+                  python-boilerplate
+                </a>
+              </h3>
+              <p class="project-desc">
+                A maintainable Copier project template tailored for modern Python engineering and AI coding
+                agents. Scaffolds typed libraries, Typer CLIs, Streamlit apps, and FastAPI services—with
+                reproducible environments, static type checking, coverage testing, and updateable template history.
+              </p>
+
+              <div class="project-visual" aria-label="Copier usage snippet">
+                <pre class="project-code"><code><span class="code-comment"># Package, Typer CLI, Streamlit, or FastAPI</span>
+<span class="code-cmd">uvx copier copy gh:amezine/python-boilerplate app</span>
+
+<span class="code-comment"># Preconfigured quality gates</span>
+uv &middot; ruff &middot; ty &middot; pytest &middot; pre-commit &middot; devcontainer</code></pre>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <div class="tag-row">
+                <span class="tag">Python 3.11+</span>
+                <span class="tag">Copier</span>
+                <span class="tag">uv</span>
+                <span class="tag">ruff &amp; ty</span>
+                <span class="tag">FastAPI / Typer / Streamlit</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/amezine/python-boilerplate" target="_blank" rel="noopener noreferrer">Explore repository &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Research, PhD & Publications ==================== -->
+    <section class="section" id="research" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">03 &middot; Scientific Track Record</span>
+            <h2 class="section-title" id="research-heading">PhD Thesis &amp; Publications</h2>
+          </div>
+          <p class="section-note">Peer-reviewed clinical AI studies and foundational active-learning research.</p>
+        </div>
+
+        <article class="phd-spotlight">
+          <div class="phd-spotlight-top">
+            <span class="phd-badge">PhD Thesis &middot; Université Paris-Saclay (2016)</span>
+            <span class="phd-nnt">NNT: 2016SACLE030 &middot; Defended 11 Oct 2016</span>
+          </div>
+          <h3 class="phd-title">
+            Design of experiments by active learning for the identification of dynamical biological systems
+          </h3>
+          <p class="phd-body">
+            Formulated laboratory experimental design for gene regulatory networks (45 unknown ODE parameters,
+            costed perturbations, fixed budget) as a sequential single-player game solved via Monte Carlo Tree
+            Search and multi-armed bandits (<strong>EDEN</strong>). Evaluated on the international
+            <strong>DREAM7</strong> benchmark against 12 participating teams, EDEN achieved the
+            <strong>lowest predictive error (#1)</strong> on unseen network trajectories and the
+            <strong>second-lowest parameter estimation error (#2)</strong>—automating the multi-step lookahead
+            previously crafted by hand.
+          </p>
+          <div class="phd-links">
+            <a href="https://amezine.github.io/active-learning-biological-systems/in-brief.html" target="_blank" rel="noopener noreferrer">Non-specialist summary &rarr;</a>
+            <a href="https://amezine.github.io/active-learning-biological-systems/" target="_blank" rel="noopener noreferrer">Full English edition</a>
+            <a href="https://theses.fr/2016SACLE030" target="_blank" rel="noopener noreferrer">Official French record (theses.fr)</a>
+          </div>
+        </article>
+
+        <div class="filter-bar" role="region" aria-label="Filter publications">
+          <div class="filter-group" role="group" aria-label="Publication category">
+            <button type="button" class="filter-btn is-active" id="filter-all" data-pub-filter="all" aria-pressed="true">
+              All (6)
+            </button>
+            <button type="button" class="filter-btn" id="filter-clinical" data-pub-filter="clinical" aria-pressed="false">
+              Clinical AI (2)
+            </button>
+            <button type="button" class="filter-btn" id="filter-phd" data-pub-filter="phd" aria-pressed="false">
+              PhD &amp; Active Learning (4)
+            </button>
+          </div>
+          <span class="filter-count" id="pub-filter-count" aria-live="polite">
+            Showing all 6 publications &amp; posters
+          </span>
+        </div>
+
+        <ol class="pub-list">
+          <li class="pub-item" id="pub-erj-2026" data-pub-category="clinical">
+            <div class="pub-year">2026</div>
+            <div>
+              <span class="pub-type pub-type--clinical">Clinical AI &middot; ERS Congress Abstract / Poster</span>
+              <h3 class="pub-title">
+                Early prediction of ARDS in community-acquired pneumonia patients using machine learning
+              </h3>
+              <p class="pub-authors">
+                Larbig, M., Esmaeili, V., McAuley, D., Witzenrath, M., Dellinger, R. P., Liakoni, V.,
+                Castellano Falcon, D., Beaussart, M., Szekely, E., <strong>Mezine, A.</strong>, Van Wouwe, L.,
+                Alhamdoosh, M., Staempfli, M., &amp; Rudolf, C.
+              </p>
+              <p class="pub-venue">
+                European Respiratory Journal, 2026, 68(Suppl. 70): PA2100 &middot; 2026 ERS Congress
+              </p>
+              <div class="pub-links">
+                <a href="https://publications.ersnet.org/content/erj/68/suppl70/pa2100" target="_blank" rel="noopener noreferrer">ERS Publications &rarr;</a>
+                <a href="https://doi.org/10.1183/13993003.congress-2026.PA2100" target="_blank" rel="noopener noreferrer">DOI</a>
+              </div>
+              <details class="pub-details">
+                <summary>Study summary &amp; validation metrics</summary>
+                <p class="pub-abstract">
+                  Trained on 341,697 de-identified US claims records (Komodo, 2016&ndash;2023) to predict
+                  progression from community-acquired pneumonia (CAP) to acute respiratory distress syndrome
+                  (ARDS). Achieved ROC-AUC = 0.89 / PR-AUC = 0.84 on the Komodo test set, generalized to an
+                  external ICU validation cohort (MIMIC-IV, n = 190: ROC-AUC = 0.88 / PR-AUC = 0.81), and
+                  flagged high-risk patients at CAP diagnosis (ROC-AUC = 0.84 / PR-AUC = 0.83), corroborated
+                  via chart review by three international ARDS specialists.
+                </p>
+              </details>
+            </div>
+          </li>
+
+          <li class="pub-item" id="pub-copd-2024" data-pub-category="clinical">
+            <div class="pub-year">2024</div>
+            <div>
+              <span class="pub-type pub-type--clinical">Clinical AI &middot; Journal Article</span>
+              <h3 class="pub-title">
+                Machine-Learning Model Identifies Patients With Alpha-1 Antitrypsin Deficiency Using Claims Records
+              </h3>
+              <p class="pub-authors">
+                Sharma, R., Hogarth, D. K., Colbaugh, R., Glass, K., <strong>Mezine, A.</strong>, Liakoni, V.,
+                Rudolf, C., Himmelhan, I., Hinson, J., &amp; Sanchirico, M.
+              </p>
+              <p class="pub-venue">
+                COPD: Journal of Chronic Obstructive Pulmonary Disease, 2024
+              </p>
+              <div class="pub-links">
+                <a href="https://doi.org/10.1080/15412555.2024.2393348" target="_blank" rel="noopener noreferrer">Journal / DOI &rarr;</a>
+              </div>
+              <details class="pub-details">
+                <summary>Study summary &amp; validation metrics</summary>
+                <p class="pub-abstract">
+                  Developed a machine-learning pipeline trained on large-scale US claims records to identify
+                  symptomatic patients with probable undiagnosed Alpha-1 Antitrypsin Deficiency (AATD),
+                  distinguishing distinct diagnostic-journey cadences from COPD without AATD and chronic liver
+                  disease. Two independent clinical experts reviewed 80 top-ranked candidates and confirmed
+                  65/80 (81%) and 62/80 (78%) as warranting AATD diagnostic testing.
+                </p>
+              </details>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-category="phd">
+            <div class="pub-year">2015</div>
+            <div>
+              <span class="pub-type pub-type--phd">PhD Research &middot; ICML Workshop</span>
+              <h3 class="pub-title">
+                Autonomous learning of parameters in differential equations
+              </h3>
+              <p class="pub-authors">
+                <strong>Mezine, A.</strong>, Llamosi, A., Letort, V., Sebag, M., &amp; d&rsquo;Alché-Buc, F.
+              </p>
+              <p class="pub-venue">
+                32nd International Conference on Machine Learning (ICML) &mdash; AutoML Workshop, July 2015
+              </p>
+              <div class="pub-links">
+                <a href="https://hal.science/hal-01272370" target="_blank" rel="noopener noreferrer">HAL Preprint &rarr;</a>
+              </div>
+              <details class="pub-details">
+                <summary>Study summary</summary>
+                <p class="pub-abstract">
+                  Introduced EDEN+, extending budgeted sequential experimental design with heterogeneous
+                  experiment costs, parallelized Monte Carlo Tree Search, and global optimization for ODE
+                  parameter estimation on challenging DREAM7 benchmarks.
+                </p>
+              </details>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-category="phd">
+            <div class="pub-year">2014</div>
+            <div>
+              <span class="pub-type pub-type--phd">PhD Research &middot; Conference Paper</span>
+              <h3 class="pub-title">
+                Experimental design in dynamical system identification: A bandit-based active learning approach
+              </h3>
+              <p class="pub-authors">
+                Llamosi, A., <strong>Mezine, A.</strong>, d&rsquo;Alché-Buc, F., Letort, V., &amp; Sebag, M.
+              </p>
+              <p class="pub-venue">
+                Joint European Conference on Machine Learning and Knowledge Discovery in Databases (ECML/PKDD), Springer, pp. 306&ndash;321, Sept 2014
+              </p>
+              <div class="pub-links">
+                <a href="https://inria.hal.science/hal-01109775v1" target="_blank" rel="noopener noreferrer">HAL-Inria &rarr;</a>
+              </div>
+              <details class="pub-details">
+                <summary>Study summary</summary>
+                <p class="pub-abstract">
+                  Formalized budgeted experimental design for gene regulatory network reverse-modeling as
+                  sequential optimization under an Upper Confidence Tree framework combining Monte Carlo
+                  tree search and multi-armed bandits (EDEN).
+                </p>
+              </details>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-category="phd">
+            <div class="pub-year">2014</div>
+            <div>
+              <span class="pub-type pub-type--phd">PhD Research &middot; Journal Article</span>
+              <h3 class="pub-title">
+                Network topology and parameter estimation: from experimental design methods to gene regulatory network kinetics using a community based approach
+              </h3>
+              <p class="pub-authors">
+                Meyer, P., Cokelaer, T., Chandran, D., &hellip; DREAM 6&amp;7 Parameter Estimation Consortium
+                (incl. team <em>amis2011</em>: <strong>Mezine, A.</strong>, Llamosi, A., Letort, V., Sebag, M., &amp; d&rsquo;Alché-Buc, F.) <em>et al.</em>
+              </p>
+              <p class="pub-venue">
+                BMC Systems Biology, 2014, 8:13
+              </p>
+              <div class="pub-links">
+                <a href="https://doi.org/10.1186/1752-0509-8-13" target="_blank" rel="noopener noreferrer">Journal / DOI &rarr;</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-category="phd">
+            <div class="pub-year">2014</div>
+            <div>
+              <span class="pub-type pub-type--phd">PhD Research &middot; Workshop Poster</span>
+              <h3 class="pub-title">
+                EDEN: Experimental Design for the Estimation of Network
+              </h3>
+              <p class="pub-authors">
+                Llamosi, A., <strong>Mezine, A.</strong>, d&rsquo;Alché-Buc, F., Letort, V., &amp; Sebag, M.
+              </p>
+              <p class="pub-venue">
+                13th European Conference on Computational Biology (ECCB) &mdash; MLSB Workshop, Sept 2014
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== Skills, Education & Credentials ==================== -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">04 &middot; Capabilities &amp; Training</span>
+            <h2 class="section-title" id="skills-heading">Technical Expertise &amp; Education</h2>
+          </div>
+          <p class="section-note">Balanced across mathematical foundations, applied ML, and production engineering.</p>
+        </div>
+
+        <div class="credentials-grid">
+          <div>
+            <h3 class="subsection-title">Technical Stack</h3>
+            <div class="skills-stack">
+              <div class="skill-group">
+                <h4 class="skill-group-title">Languages &amp; Data Processing</h4>
+                <p class="skill-group-items">
+                  Python (Expert), SQL (PostgreSQL, Snowflake / Snowpark), Pandas, Polars, Rust
+                </p>
+              </div>
+              <div class="skill-group">
+                <h4 class="skill-group-title">AI &amp; Machine Learning</h4>
+                <p class="skill-group-items">
+                  PyTorch, Deep Learning, NLP (NER, LLMs, Fine-Tuning, Prompt Engineering, RAG),
+                  Active Learning, Reinforcement Learning, Computer Vision, Bayesian Statistics,
+                  Scikit-learn, RASA, spaCy
+                </p>
+              </div>
+              <div class="skill-group">
+                <h4 class="skill-group-title">Data Engineering &amp; MLOps</h4>
+                <p class="skill-group-items">
+                  Large-Scale ETL Pipelines, Production Model Deployment, Docker, MLflow, Kedro,
+                  Flask, FastAPI, On-Premise GPU Inference, Database Design, AWS, Azure
+                </p>
+              </div>
+              <div class="skill-group">
+                <h4 class="skill-group-title">Collaboration &amp; Delivery</h4>
+                <p class="skill-group-items">
+                  Translating complex modeling concepts for clinical and business stakeholders,
+                  analytical synthesis, risk management, cross-functional execution
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="subsection-title">Education</h3>
+            <ul class="edu-list">
+              <li class="edu-item">
+                <div class="edu-head">
+                  <span class="edu-degree">PhD in Computer Science</span>
+                  <span class="edu-year">2016</span>
+                </div>
+                <div class="edu-school">Université Paris-Saclay, France (prepared at Université d&rsquo;Évry)</div>
+                <div class="edu-focus">AI for Computational Biology, Active Learning, Dynamical Systems</div>
+              </li>
+              <li class="edu-item">
+                <div class="edu-head">
+                  <span class="edu-degree">Research Master (M2) in Computer Science</span>
+                  <span class="edu-year">2012</span>
+                </div>
+                <div class="edu-school">Université d&rsquo;Évry Val d&rsquo;Essonne, France</div>
+                <div class="edu-focus">Data Mining, Machine Learning, Handwritten Text Recognition</div>
+              </li>
+              <li class="edu-item">
+                <div class="edu-head">
+                  <span class="edu-degree">Engineering Degree in Mechanical Modeling</span>
+                  <span class="edu-year">2008</span>
+                </div>
+                <div class="edu-school">École MATMECA, Bordeaux, France</div>
+                <div class="edu-focus">Diplôme d&rsquo;Ingénieur &middot; Applied Mathematics &amp; Numerical Modeling</div>
+              </li>
+            </ul>
+
+            <div class="cert-box">
+              <h4>Certifications &amp; Languages</h4>
+              <p>
+                <strong>Certifications:</strong> Azure Cloud Computing (2020) &middot; Deep Learning (2017) &middot; GDPR Certificate (2022)
+              </p>
+              <p>
+                <strong>Languages:</strong> French (Native) &middot; English (Professional)
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-title">Hiring for Senior Data Science or Applied ML?</h2>
+          <p class="footer-sub">
+            Open to permanent roles across Geneva, Lausanne, and Switzerland (Hybrid or Remote).
+            Reach out on LinkedIn to discuss opportunities or request direct contact details.
+          </p>
+        </div>
+        <div class="footer-actions">
+          <a
+            class="btn btn-primary"
+            id="cta-linkedin-footer"
+            href="https://www.linkedin.com/in/amezine"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Message on LinkedIn
+          </a>
+          <button type="button" class="btn btn-secondary" id="print-cv-footer" data-print-cv>
+            Print / Save CV
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Adel Mezine, PhD &middot; Geneva, Switzerland</span>
+        <div class="footer-bottom-links">
+          <a href="https://github.com/amezine" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/amezine" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.researchgate.net/profile/Adel-Mezine" target="_blank" rel="noopener noreferrer">ResearchGate</a>
+          <a href="https://amezine.github.io/active-learning-biological-systems/" target="_blank" rel="noopener noreferrer">PhD Thesis</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
