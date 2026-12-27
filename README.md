@@ -10,11 +10,11 @@
 
 ## Profile
 
-PhD in Computer Science (Université Paris-Saclay) with **8+ years of industry experience** designing large-scale data pipelines, production machine learning systems, and NLP/LLM solutions across healthcare, pharmaceuticals, rail transport, and IoT. Deep practical expertise in **Gradient Boosting**, **Scikit-learn**, clinical NLP / LLMs / RAG, large-scale Snowflake/Snowpark data engineering, and Bayesian / active-learning methods.
+PhD in Computer Science (Université Paris-Saclay) with **8+ years of industry experience** designing large-scale data pipelines, production machine learning systems, and NLP/LLM solutions across healthcare, pharmaceuticals, rail transport, and IoT. Deep practical expertise in machine learning (**Scikit-learn**), clinical NLP / LLMs / RAG, large-scale Snowflake/Snowpark data engineering, and Bayesian / active-learning methods.
 
 ## Selected Impact
 
-- **Clinical AI & Healthcare at Scale ([Volv Global](https://amezine.github.io/amezine/#experience), Lausanne · 2022–2025):** Built automated ETL pipelines over cohorts of millions of medical records, **Gradient Boosting & Scikit-learn** models for rare-disease early detection, fine-tuned LLMs and on-premise GPU RAG systems, and Snowpark optimizations on Snowflake. Co-authored peer-reviewed studies in *COPD* (2024; 81% & 78% specialist validation) and *European Respiratory Journal* (ERS 2026; 341k-patient cohort, 0.89 ROC-AUC test / 0.88 external MIMIC-IV ICU validation).
+- **Clinical AI & Healthcare at Scale ([Volv Global](https://amezine.github.io/amezine/#experience), Lausanne · 2022–2025):** Built automated ETL pipelines over cohorts of millions of medical records, **Gradient Boosting** classification models for rare-disease early detection, **QLoRA** LLM fine-tuning and on-premise GPU RAG systems, and Snowpark optimizations on Snowflake. Co-authored peer-reviewed studies in *COPD* (2024; 81% & 78% specialist validation) and *European Respiratory Journal* (ERS 2026; 341k-patient cohort, 0.89 ROC-AUC test / 0.88 external MIMIC-IV ICU validation).
 - **Production NLP & Genomics (Tessella / Capgemini Engineering, Paris · 2019–2021):** Shipped Flask NER models for SNCF maintenance logs, AWS cloud infrastructure for RASA/spaCy health-monitoring agents, and interactive genomic analytics dashboards for GSK.
 - **Geospatial ML & IoT (Weenect, Paris · 2016–2019):** Engineered geospatial time-series anomaly/POI detection, Bayesian urban localization filters, and embedded MEMS fall-detection models.
 - **PhD Research (Université Paris-Saclay · 2016):** Placed **5th out of 12** teams during the 2012 DREAM7 competition (team *amis2011*), then designed **EDEN**—a Monte Carlo Tree Search and multi-armed bandit active-learning algorithm for biological ODE systems that, in post-competition evaluation under reproduced conditions, achieved the lowest predictive error and second-lowest parameter error compared with the competition field. Published at ECML/PKDD, ICML AutoML, and *BMC Systems Biology*.
@@ -41,7 +41,7 @@ PhD in Computer Science (Université Paris-Saclay) with **8+ years of industry e
 
 | Area | Technologies & Methods |
 | :--- | :--- |
-| **AI & Machine Learning** | Scikit-learn (Expert), Gradient Boosting, Tabular ML, NLP (NER, LLMs, Fine-Tuning, Prompt Engineering, RAG), Active Learning, Reinforcement Learning, Bayesian Statistics, Computer Vision, RASA, spaCy |
+| **AI & Machine Learning** | Scikit-learn (Expert), Gradient Boosting, Tabular ML, NLP (NER, LLMs, QLoRA Fine-Tuning, Prompt Engineering, RAG), Active Learning, Reinforcement Learning, Bayesian Statistics, Computer Vision, RASA, spaCy |
 | **Languages & Data** | Python (Expert), SQL (PostgreSQL, Snowflake / Snowpark), Pandas, Polars, Rust |
 | **Engineering & MLOps** | Large-Scale ETL Pipelines, Docker / Podman, MLflow, Kedro, Flask, FastAPI, Gradio, On-Premise GPU Inference, AWS, Azure |
 | **Credentials & Languages** | PhD CS (Paris-Saclay) · Azure Cloud (2020), Deep Learning (2017), GDPR (2022) · French (Native), English (Professional) |
